@@ -27,3 +27,4 @@ console.log("parsed Path: ",parsed);
 console.log("\n"+"-".repeat(150)+"\n");
 
 console.log("formated path: ",path.format(parsed));
+
